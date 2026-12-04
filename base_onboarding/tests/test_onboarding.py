@@ -14,7 +14,11 @@ class TestOnboarding(common.TransactionCase):
         cls.onboarding_group = cls.env.ref("base_onboarding.onboarding_group")
         cls.user_admin = cls.env.ref("base.user_admin")
 
-    def test_onboarding_wizard_workflow(self):
+    @patch(
+        "odoo.addons.base_vat.models.res_partner.ResPartner._check_vies_iap",
+        return_value="valid",
+    )
+    def test_onboarding_wizard_workflow(self, _mock_vies):
         """Test wizard steps navigation and state transitions."""
         wizard = self.wizard_model.with_user(self.user_admin).create({})
         self.assertEqual(wizard.state, "start")
