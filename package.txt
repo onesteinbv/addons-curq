@@ -378,6 +378,7 @@ oca/website_mass_mailing_altcha
 oca/website_event_calendar
 oca/website_sale_resource_booking
 oca/website_snippet_openstreetmap
+oca/website_llms
 oca/website_geoengine
 oca/website_geoengine_store_locator
 oca/operating_unit

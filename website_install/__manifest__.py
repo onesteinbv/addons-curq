@@ -40,6 +40,7 @@
         "website_analytics_matomo",
         "website_branding",
         "website_geoengine_store_locator",
+        "website_llms",
     ],
     "bundle": True,
 }
