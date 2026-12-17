@@ -13,6 +13,9 @@ container_accessibility
 container_s3
 digest_configuration
 digest_disable
+dms_usability
+dms_project_usability
+dms_install
 hr_accessibility
 hr_timesheet_sheet_accessibility
 l10n_de_install

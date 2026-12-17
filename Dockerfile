@@ -68,6 +68,9 @@ COPY --parents \
 	account_branding \
 	website_branding \
 	website_breadcrumb_usability \
+	dms_install \
+	dms_usability \
+	dms_project_usability \
 	./
 
 RUN apt-get install git -y
