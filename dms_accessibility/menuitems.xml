@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="dms.cat_menu_dms_config_system" model="ir.ui.menu">
+        <field
+            name="excluded_group_ids"
+            eval="[Command.link(ref('container_accessibility.group_restricted'))]"
+        />
+    </record>
+</odoo>
