@@ -2,7 +2,7 @@
 <odoo noupdate="1">
     <record id="dms_storage_documents" model="dms.storage">
         <field name="name">Documents Storage</field>
-        <field name="save_type">database</field>
+        <field name="save_type">file</field>
     </record>
     <record id="dms_storage_partner_attachments" model="dms.storage">
         <field name="name">Partner Attachment Storage</field>
