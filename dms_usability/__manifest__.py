@@ -13,6 +13,9 @@
         "data/dms_category_data.xml",
         "data/dms_tag_data.xml",
         "data/dms_directory_data.xml",
+        "data/ir_actions_act_window_data.xml",
         "security/res_users_data.xml",
+        "views/dms_category_views.xml",
+        "views/dms_tag_views.xml",
     ],
 }

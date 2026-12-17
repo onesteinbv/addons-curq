@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="dms.action_dms_tag" model="ir.actions.act_window">
+        <field name="context">{}</field>
+    </record>
+</odoo>
