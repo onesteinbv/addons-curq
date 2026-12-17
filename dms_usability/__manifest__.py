@@ -10,6 +10,8 @@
     "data": [
         "data/dms_access_group_data.xml",
         "data/dms_storage_data.xml",
+        "data/dms_category_data.xml",
+        "data/dms_tag_data.xml",
         "data/dms_directory_data.xml",
         "security/res_users_data.xml",
     ],

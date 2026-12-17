@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo noupdate="1">
+    <record id="dms_category_corporate" model="dms.category">
+        <field name="name">Corporate</field>
+    </record>
+    <record id="dms_category_policy_procedure" model="dms.category">
+        <field name="name">Policy &amp; Procedure</field>
+        <field name="parent_id" ref="dms_category_corporate" />
+    </record>
+    <record id="dms_category_report_minutes" model="dms.category">
+        <field name="name">Report &amp; Minutes</field>
+        <field name="parent_id" ref="dms_category_corporate" />
+    </record>
+    <record id="dms_category_certificate_license" model="dms.category">
+        <field name="name">Certificate &amp; License</field>
+        <field name="parent_id" ref="dms_category_corporate" />
+    </record>
+
+    <record id="dms_category_commercial" model="dms.category">
+        <field name="name">Commercial</field>
+    </record>
+    <record id="dms_category_proposal_quotation" model="dms.category">
+        <field name="name">Proposal &amp; Quotation</field>
+        <field name="parent_id" ref="dms_category_commercial" />
+    </record>
+    <record id="dms_category_contract_agreement" model="dms.category">
+        <field name="name">Contract &amp; Agreement</field>
+        <field name="parent_id" ref="dms_category_commercial" />
+    </record>
+    <record id="dms_category_order_confirmation" model="dms.category">
+        <field name="name">Order &amp; Confirmation</field>
+        <field name="parent_id" ref="dms_category_commercial" />
+    </record>
+
+    <record id="dms_category_finance" model="dms.category">
+        <field name="name">Finance</field>
+    </record>
+    <record id="dms_category_invoice_credit_note" model="dms.category">
+        <field name="name">Invoice &amp; Credit Note</field>
+        <field name="parent_id" ref="dms_category_finance" />
+    </record>
+    <record id="dms_category_receipt_expense" model="dms.category">
+        <field name="name">Receipt &amp; Expense</field>
+        <field name="parent_id" ref="dms_category_finance" />
+    </record>
+    <record id="dms_category_tax_banking" model="dms.category">
+        <field name="name">Tax &amp; Banking</field>
+        <field name="parent_id" ref="dms_category_finance" />
+    </record>
+
+    <record id="dms_category_people" model="dms.category">
+        <field name="name">People</field>
+    </record>
+    <record id="dms_category_employment" model="dms.category">
+        <field name="name">Employment</field>
+        <field name="parent_id" ref="dms_category_people" />
+    </record>
+    <record id="dms_category_training_certification" model="dms.category">
+        <field name="name">Training &amp; Certification</field>
+        <field name="parent_id" ref="dms_category_people" />
+    </record>
+
+    <record id="dms_category_communication" model="dms.category">
+        <field name="name">Communication</field>
+    </record>
+    <record id="dms_category_marketing_material" model="dms.category">
+        <field name="name">Marketing Material</field>
+        <field name="parent_id" ref="dms_category_communication" />
+    </record>
+    <record id="dms_category_correspondence" model="dms.category">
+        <field name="name">Correspondence</field>
+        <field name="parent_id" ref="dms_category_communication" />
+    </record>
+</odoo>
