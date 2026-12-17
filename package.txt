@@ -16,6 +16,7 @@ digest_disable
 dms_usability
 dms_project_usability
 dms_accessibility
+dms_branding
 dms_install
 hr_accessibility
 hr_timesheet_sheet_accessibility
