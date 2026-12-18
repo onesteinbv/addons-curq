@@ -71,6 +71,7 @@ COPY --parents \
 	dms_install \
 	dms_usability \
 	dms_accessibility \
+	dms_branding \
 	dms_project_usability \
 	./
 
