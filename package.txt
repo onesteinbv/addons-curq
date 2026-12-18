@@ -271,7 +271,6 @@ oca/document_page
 oca/document_page_partner
 oca/document_page_project
 oca/document_page_reference
-oca/document_url
 oca/fetchmail_notify_error_to_sender
 oca/fs_attachment
 oca/fs_storage
