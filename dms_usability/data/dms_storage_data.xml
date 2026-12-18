@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo noupdate="1">
+    <record id="dms_storage_documents" model="dms.storage">
+        <field name="name">Documents Storage</field>
+        <field name="save_type">file</field>
+    </record>
+    <record id="dms_storage_partner_attachments" model="dms.storage">
+        <field name="name">Partner Attachment Storage</field>
+        <field name="save_type">attachment</field>
+        <field name="inherit_access_from_parent_record" eval="True" />
+        <field name="include_message_attachments" eval="True" />
+        <field name="model_ids" eval="[(4, ref('base.model_res_partner'))]" />
+    </record>
+</odoo>

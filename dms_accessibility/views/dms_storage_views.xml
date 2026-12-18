@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="dms_storage_view_form" model="ir.ui.view">
+        <field name="name">dms.storage.form.inherit.dms.accessibility</field>
+        <field name="model">dms.storage</field>
+        <field name="inherit_id" ref="dms.view_dms_storage_form" />
+        <field name="arch" type="xml">
+            <button name="action_storage_migrate" position="attributes">
+                <attribute
+                    name="groups"
+                >!container_accessibility.group_restricted</attribute>
+            </button>
+            <button
+                name="%(dms.action_dms_file_storage_migration)d"
+                position="attributes"
+            >
+                <attribute
+                    name="groups"
+                >!container_accessibility.group_restricted</attribute>
+            </button>
+        </field>
+    </record>
+</odoo>

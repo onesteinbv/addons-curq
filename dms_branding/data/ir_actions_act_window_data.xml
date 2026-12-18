@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="dms.action_dms_files_storage" model="ir.actions.act_window">
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Click to add a new file.</p>
+            <p>Files are used to save content directly in CURQ.</p>
+        </field>
+    </record>
+    <record id="dms.action_dms_file_storage_migration" model="ir.actions.act_window">
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Add a new File.</p>
+            <p>Files are used to save content directly in CURQ.</p>
+        </field>
+    </record>
+    <record id="dms.action_dms_files_directory" model="ir.actions.act_window">
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Click to add a new file.</p>
+            <p>Files are used to save content directly in CURQ.</p>
+        </field>
+    </record>
+    <record id="dms.action_dms_files_all_directory" model="ir.actions.act_window">
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Click to add a new file.</p>
+            <p>Files are used to save content directly in CURQ.</p>
+        </field>
+    </record>
+    <record id="dms.action_dms_file" model="ir.actions.act_window">
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Add a new File.</p>
+            <p>Files are used to save content directly in CURQ.</p>
+        </field>
+    </record>
+    <record id="dms.action_dms_file_migration" model="ir.actions.act_window">
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Add a new File.</p>
+            <p>Files are used to save content directly in CURQ.</p>
+        </field>
+    </record>
+</odoo>

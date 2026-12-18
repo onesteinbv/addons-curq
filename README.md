@@ -43,6 +43,7 @@ These are the bundles that come with CURQ out of the box.
 - **eCommerce** (`website_sale_install`): Sell your products online
 - **Booking Management** (`resource_booking_install`): Manage appointments and resource booking
 - **Subscription Management** (`subscription_install`): Manage subscriptions and create recurring invoices
+- **Document Management** (`dms_install`): Manage documents, like contracts, templates, media, and other files
 
 ### Localization Bundles
 

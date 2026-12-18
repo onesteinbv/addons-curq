@@ -22,7 +22,8 @@
                 'sale_install',
                 'survey_install',
                 'resource_booking_install',
-                'subscription_install'
+                'subscription_install',
+                'dms_install',
             ])]
         </field>
     </record>

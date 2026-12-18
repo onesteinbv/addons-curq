@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="dms_tag_view_search" model="ir.ui.view">
+        <field name="name">dms.tag.search.inherit.dms.usability</field>
+        <field name="model">dms.tag</field>
+        <field name="inherit_id" ref="dms.view_dms_tag_search" />
+        <field name="arch" type="xml">
+            <filter name="group_by_category" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </filter>
+        </field>
+    </record>
+    <record id="dms_tag_view_list" model="ir.ui.view">
+        <field name="name">dms.tag.list.inherit.dms.usability</field>
+        <field name="model">dms.tag</field>
+        <field name="inherit_id" ref="dms.view_dms_tag_tree" />
+        <field name="arch" type="xml">
+            <field name="category_id" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </field>
+        </field>
+    </record>
+    <record id="dms_tag_view_form" model="ir.ui.view">
+        <field name="name">dms.tag.form.inherit.dms.usability</field>
+        <field name="model">dms.tag</field>
+        <field name="inherit_id" ref="dms.view_dms_tag_form" />
+        <field name="arch" type="xml">
+            <field name="category_id" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </field>
+        </field>
+    </record>
+</odoo>

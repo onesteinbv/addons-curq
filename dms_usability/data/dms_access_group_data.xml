@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo noupdate="1">
+    <record id="dms_access_group_internal_users" model="dms.access.group">
+        <field name="name">Internal Users</field>
+        <field name="perm_create" eval="True" />
+        <field name="perm_write" eval="True" />
+        <field name="perm_unlink" eval="True" />
+        <field name="group_ids" eval="[(4, ref('base.group_user'))]" />
+    </record>
+</odoo>

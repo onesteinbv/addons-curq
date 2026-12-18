@@ -119,7 +119,8 @@
                 'sale_install',
                 'survey_install',
                 'resource_booking_install',
-                'subscription_install'
+                'subscription_install',
+                'dms_install'
             ]), ('name', '=like', 'theme_%')]
         </field>
         <field name="perm_read" eval="0" />

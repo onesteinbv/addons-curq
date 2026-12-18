@@ -13,6 +13,11 @@ container_accessibility
 container_s3
 digest_configuration
 digest_disable
+dms_usability
+dms_project_usability
+dms_accessibility
+dms_branding
+dms_install
 hr_accessibility
 hr_timesheet_sheet_accessibility
 l10n_de_install
@@ -263,14 +268,9 @@ oca/date_range
 oca/disable_odoo_online
 oca/document_knowledge
 oca/document_page
-oca/document_page_access_group
-oca/document_page_access_group_user_role
-oca/document_page_approval
-oca/document_page_group
 oca/document_page_partner
 oca/document_page_project
 oca/document_page_reference
-oca/document_url
 oca/fetchmail_notify_error_to_sender
 oca/fs_attachment
 oca/fs_storage
@@ -399,3 +399,4 @@ oca/website_sendcloud_official
 oca/survey_xlsx
 oca/survey_question_type_nps
 oca/iap_alternative_provider
+oca/dms

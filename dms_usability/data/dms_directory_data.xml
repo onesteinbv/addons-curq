@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo noupdate="1">
+    <record id="dms_directory_policies" model="dms.directory">
+        <field name="name">Policies &amp; Procedures</field>
+        <field name="is_root_directory" eval="True" />
+        <field name="storage_id" ref="dms_storage_documents" />
+        <field name="group_ids" eval="[(4, ref('dms_access_group_internal_users'))]" />
+    </record>
+    <record id="dms_directory_templates" model="dms.directory">
+        <field name="name">Templates</field>
+        <field name="is_root_directory" eval="True" />
+        <field name="storage_id" ref="dms_storage_documents" />
+        <field name="group_ids" eval="[(4, ref('dms_access_group_internal_users'))]" />
+    </record>
+    <record id="dms_directory_finance" model="dms.directory">
+        <field name="name">Finance</field>
+        <field name="is_root_directory" eval="True" />
+        <field name="storage_id" ref="dms_storage_documents" />
+        <field name="group_ids" eval="[(4, ref('dms_access_group_internal_users'))]" />
+    </record>
+    <record id="dms_directory_human_resources" model="dms.directory">
+        <field name="name">Human Resources</field>
+        <field name="is_root_directory" eval="True" />
+        <field name="storage_id" ref="dms_storage_documents" />
+        <field name="group_ids" eval="[(4, ref('dms_access_group_internal_users'))]" />
+    </record>
+    <record id="dms_directory_contracts" model="dms.directory">
+        <field name="name">Legal &amp; Contracts</field>
+        <field name="is_root_directory" eval="True" />
+        <field name="storage_id" ref="dms_storage_documents" />
+        <field name="group_ids" eval="[(4, ref('dms_access_group_internal_users'))]" />
+    </record>
+    <record id="dms_directory_sales_customers" model="dms.directory">
+        <field name="name">Sales &amp; Customers</field>
+        <field name="is_root_directory" eval="True" />
+        <field name="storage_id" ref="dms_storage_documents" />
+        <field name="group_ids" eval="[(4, ref('dms_access_group_internal_users'))]" />
+    </record>
+    <record id="dms_directory_marketing_brand" model="dms.directory">
+        <field name="name">Marketing &amp; Brand</field>
+        <field name="is_root_directory" eval="True" />
+        <field name="storage_id" ref="dms_storage_documents" />
+        <field name="group_ids" eval="[(4, ref('dms_access_group_internal_users'))]" />
+    </record>
+
+    <record id="dms_directory_media" model="dms.directory">
+        <field name="name">Media</field>
+        <field name="is_root_directory" eval="True" />
+        <field name="storage_id" ref="dms_storage_documents" />
+        <field name="group_ids" eval="[(4, ref('dms_access_group_internal_users'))]" />
+    </record>
+    <record id="dms_directory_photos" model="dms.directory">
+        <field name="name">Photos</field>
+        <field name="parent_id" ref="dms_directory_media" />
+    </record>
+    <record id="dms_directory_videos" model="dms.directory">
+        <field name="name">Videos</field>
+        <field name="parent_id" ref="dms_directory_media" />
+    </record>
+    <record id="dms_directory_graphics" model="dms.directory">
+        <field name="name">Graphics</field>
+        <field name="parent_id" ref="dms_directory_media" />
+    </record>
+
+    <record id="dms_directory_partners" model="dms.directory">
+        <field name="name">Partners</field>
+        <field name="is_root_directory" eval="True" />
+        <field name="storage_id" ref="dms_storage_partner_attachments" />
+        <field name="model_id" ref="base.model_res_partner" />
+        <field name="res_model">res.partner</field>
+    </record>
+</odoo>
