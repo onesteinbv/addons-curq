@@ -70,6 +70,7 @@ COPY --parents \
 	website_breadcrumb_usability \
 	dms_install \
 	dms_usability \
+	dms_accessibility \
 	dms_project_usability \
 	./
 
